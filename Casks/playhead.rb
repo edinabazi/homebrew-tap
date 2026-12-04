@@ -1,9 +1,9 @@
 cask "playhead" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.0"
-  sha256 arm:   "28b228e88dbf10b665bd200d2f5de43cc60d251c2f33ff200deff309e6831611",
-         intel: "c7902ffa69132d18e149a122176960a613961c9f4cfd3886152b2744d4b5e557"
+  version "0.4.0"
+  sha256 arm:   "adedb678b6ae0d5c8dfd928ad98a404bc26359e751921cf53b18de462a76d430",
+         intel: "1a8f8cd07ea1882aa6b008af167b31cebae25f9c15f6c38c7fddc28286499a19"
 
   url "https://github.com/edinabazi/playhead/releases/download/v#{version}/Playhead-mac-#{arch}.dmg"
   name "Playhead"
